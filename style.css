@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  background: #fff;
+  max-width: 800px;
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+  padding: 20px;
+  background: radial-gradient(circle,rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+/* Overview Cards */
+.overview {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  gap: 10px;
+}
+
+.card {
+  flex: 1;
+  background: #fafafa;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.05);
+}
+
+.card.income p { color: green; font-weight: bold; }
+.card.expense p { color: red; font-weight: bold; }
+.card.balance p { color: #2c3e50; font-weight: bold; }
+
+form {
+  margin-bottom: 25px;
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: inset 0px 2px 6px rgba(0,0,0,0.05);
+}
+
+form h2 {
+  margin-bottom: 10px;
+  color: #34495e;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+input[type="text"], input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+input[type="text"]:focus, input[type="number"]:focus {
+  border-color: #2980b9;
+}
+
+.radios {
+  display: flex;
+  gap: 15px;
+  font-size: 14px;
+}
+
+.btn {
+  background: #2980b9;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-right: 10px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #3498db;
+}
+
+.btn.reset {
+  background: #e74c3c;
+}
+
+.btn.reset:hover {
+  background: #c0392b;
+}
+
+.filters {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.list-container {
+  background: #fafafa;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.list-container h2 {
+  margin-bottom: 10px;
+}
+
+#transaction-list {
+  list-style: none;
+}
+
+#transaction-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  box-shadow: 0px 1px 4px rgba(0,0,0,0.1);
+}
+
+#transaction-list li.income {
+  border-left: 6px solid green;
+}
+
+#transaction-list li.expense {
+  border-left: 6px solid red;
+}
+
+.actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 10px;
+  color: #2980b9;
+}
+
+.actions button:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .overview {
+    flex-direction: column;
+  }
+}

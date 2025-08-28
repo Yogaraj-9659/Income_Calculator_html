@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Income Expense Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <div class="container">
+        <h1>💰 Income Expense Calculator</h1>
+
+        <div class="overview">
+            <div class="card income">
+                <h3>Total Income</h3>
+                <p id="total-income">₹0</p>
+            </div>
+            <div class="card expense">
+                <h3>Total Expense</h3>
+                <p id="total-expense">₹0</p>
+            </div>
+            <div class="card balance">
+                <h3>Net Balance</h3>
+                <p id="net-balance">₹0</p>
+            </div>
+        </div>
+
+        <form id="transaction-form">
+            <h2>Add New Entry</h2>
+            <div class="form-group">
+                <input type="text" id="description" placeholder="Enter description" required>
+            </div>
+            <div class="form-group">
+                <input type="number" id="amount" placeholder="Enter amount (e.g. 500)" required>
+            </div>
+            <div class="form-group radios">
+                <label><input type="radio" name="type" value="income" checked> Income</label>
+                <label><input type="radio" name="type" value="expense"> Expense</label>
+            </div>
+            <button type="submit" class="btn">Add Entry</button>
+            <button type="reset" class="btn reset">Reset</button>
+        </form>
+
+        <div class="filters">
+            <label><input type="radio" name="filter" value="all" checked> All</label>
+            <label><input type="radio" name="filter" value="income"> Income</label>
+            <label><input type="radio" name="filter" value="expense"> Expense</label>
+        </div>
+
+        <div class="list-container">
+            <h2>Transaction History</h2>
+            <ul id="transaction-list">
+
+            </ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
